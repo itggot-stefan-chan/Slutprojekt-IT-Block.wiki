@@ -8,6 +8,6 @@ Unga barn har ingen större intresse av att använda appen, men kan behöva den 
 
 Vuxna personer och pensionärer är förbi den perioden där de behöver hålla koll på studier, däremot så kan vissa personer(föräldrar) behöva hjälp i att hålla koll på händelser och kan nog hitta användningar för appen trots appen inte är riktad för dem.
 
-Övriga personer utanför målgrupperna som kan tänkas anv
+Övriga personer utanför målgrupperna som kan tänkas använda appen är personer som vill veta hur det går för just studenter som använder appen och vill se om de får det bättre eller sämre. Till exempelvis lärare.
 
 Åldern i målgruppen sträcker sig från 9-23 och upp till 60 ifall föräldrar bestämmer sig att använda appen.
