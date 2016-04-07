@@ -6,7 +6,7 @@ Rickard - 20 år (Student)
 Har svårigheter att balansera tid för studier och sociala aktiviteter  
 Bor med sin flickvän
 
-Svensson - en förälder till Timmy
-Orolig för hur Timmy klarar sig i skolan  
-Se Timmy för livssistuation
+Svensson - 43 år (Förälder)  
+Orolig för hur hans barn klarar sig i skolan  
+Lever ensamstående med sin dotter  
 
