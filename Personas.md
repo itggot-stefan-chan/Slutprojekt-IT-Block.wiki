@@ -1,6 +1,6 @@
 Timmy - 11 år (Årskurs 5)  
 Har problem med att komma ihåg att göra läxor  
-Lever med sin familj som består av hans arbetande farsa och iväg-studerande syster, modern har avlidit  
+Lever med sin familj som består av hans arbetande mamma och iväg-studerande syster, modern har avlidit  
 Är en grabb med god hjärta men inte akademisk inriktad, typisk svensk förortspojke, försvarar sin personlighet aggressivt om han blir utsatt  
 Spelar spel eller hänger ut med sina vänner på fritiden      
 Gillar att spela på mobilen och sin spelkonsol, etc. Subway Surf och Call of Duty   
