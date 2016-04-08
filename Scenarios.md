@@ -1,4 +1,4 @@
-**Timmy registrerar och sätter upp en schema**
+**Timmy registrerar och sätter upp ett schema**
   
 Timmy har fått skäll efter att han har missat en inlämning igen, han går efter skolan hem och startar upp sin spelkonsol för att lira lite Call of Duty. Han spelar tills hans mamma säger att det är middag, under middagen klagar hans mamma på hans dåliga betyg samt att han inte har gjort läxor. Timmy säger tillbaka att han försöker, men glömmer konstant och han har dålig koll på tiden. Timmys mamma har en lösning, hans syster som studerar i en annan stad har genom hennes pojkvän hittat en sida, "Overseer" som har hjälp honom att bygga upp en schema och hålla koll på grejer. Hon mailar länken till honom och Timmy går efter middagen in till sidan.  
 
