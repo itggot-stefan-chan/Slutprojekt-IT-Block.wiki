@@ -19,7 +19,7 @@ Studerar Logistik på Chalmers
 
 Svensson - 43 år (Förälder)  
 Orolig för hur sitt barn klarar sig i skolan  
-Lever ensamstående med sin dotter i en 4-rums lägenhet  
+Lever ensamstående med sin dotter och sin son i en 4-rums lägenhet  
 Har levt under depression under en längre period och känner sig då och då nedlåten, men är i för det mesta normal, kan vara lite överskyddande  
 Arbetar från 9 till 17 som chef på ett kontor i en bolag, kollar på tv-såpor efter middag  
 Gillar att kolla på TV och fiske  
