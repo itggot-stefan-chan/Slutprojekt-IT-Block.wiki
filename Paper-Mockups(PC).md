@@ -1,1 +1,17 @@
-![](https://drive.google.com/open?id=0By5nkoStcEPFWktJUnU5YV9KazQ)  
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_131910.jpg)
+Startsidan  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_131933.jpg)
+Registrering av normal och förälderkonto  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_131825.jpg)
+Överblick av normal konto  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_131621.jpg)
+Överblick av föräldrarkonto  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_131825.jpg)
+Kalender  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/20160412_142709.jpg)
+Föräldrar-konfimering & Barn tilläggning
