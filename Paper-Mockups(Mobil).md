@@ -17,4 +17,10 @@ Registrering av förälder-konto
 Kalender  
 
 ![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28Mobil%29/20160412_143857.jpg)
-Konfirmering av förälder-konto & Barn-tilläggning (VARNING: Är flippad åt sidleds)
+Konfirmering av förälder-konto & Barn-tilläggning (VARNING: Är flippad åt sidleds)  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28Mobil%29/20160414_120016.jpg)
+Skapelse av "Händelse"  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28Mobil%29/20160414_120030.jpg)
+Skapelse av "Schema", har en expand/minimize för preview av schema
