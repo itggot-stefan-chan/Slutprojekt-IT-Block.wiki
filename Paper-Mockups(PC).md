@@ -14,4 +14,10 @@ Registrering av normal och förälderkonto
 Kalender  
 
 ![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28PC%29/20160412_142709.jpg)
-Föräldrar-konfimering & Barn tilläggning
+Föräldrar-konfimering & Barn tilläggning  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28PC%29/20160414_115913.jpg)
+Skapelse av "Händelser"  
+
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28PC%29/20160414_115928.jpg)
+Skapelse av "Schema"
