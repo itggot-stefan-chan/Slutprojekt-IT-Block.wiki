@@ -4,7 +4,7 @@ Startsidan
 ![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups(PC)/20160412_131933.jpg)
 Registrering av normal och förälderkonto  
 
-![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups(PC)/20160412_131825.jpg)
+![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups%28PC%29/20160412_131635.jpg)
 Överblick av normal konto  
 
 ![](https://github.com/itggot-stefan-chan/Slutprojekt-IT-Block/blob/master/Mockups(PC)/20160412_131621.jpg)
