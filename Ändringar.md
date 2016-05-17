@@ -4,4 +4,8 @@ Tog bort beskrivning av schema eftersom vem behöver beskriva det?, inte ens sce
 
 05 - 03 - 16  
 
-Tog bort preview av schema för jag tror inte att den är nödvändigt och vet inte heller hur jag ska få det fungera.
+Tog bort preview av schema för jag tror inte att den är nödvändigt och vet inte heller hur jag ska få det fungera.  
+
+05 -17 - 16  
+
+Överväger att ta bort notifikationsfunktionen
