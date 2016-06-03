@@ -1,0 +1,8 @@
+# Det som jag tyckte gick bra  
+Det gick bra på att komma på konceptet bakom sidan och från det skapa funktionerna som gör sidan fungerande och inte bara html. I designen kopierade jag inte från mitt förra arbete utan höll det till hur prototypen såg ut. Resultatet höll i slutändan och några små ändringar gjordes(flyttade en knapp dit och sådant), hänvisa till "Ändringar" ifall du vill veta mer. När det kommer till kodningen så gick det fort med och relativt enkelt med html eftersom jag har nu lite erfarenhet från den förra webprojektet. I ruby fick jag kolla på sinatra-kod som vi gjorde med dig för att starta, men efter en tag så började jag veta hur det fungerar och lyckas på egen hand skriva koden med lite hjälp. Kalendar-koden som Erik Jergeus använder? Jag skapade den originala versionen.  
+
+# Det som jag tyckte gick mindre bra  
+Det var en massa krångel med att kalla rätt värde från class-objecten som tog hela lektioner på att lösa. Det var inte förran de sista veckorna jag förstod hur man kallade värden på class och spenderade inte stora mängder av tid på det. Implementeringen av Javascript var det som jag tyckte gick värst, jag visste knappt vad jag gjorde och allt fungerade inte.
+
+# Slutsats  
+Allt i allt så tycker jag projektet har varit en success, jag har lärt mig en del i programmering från misstag och googlande. Det kunde ha gått lite bättre om jag hade kommit på lösningar till de problem jag stött på i början. Designen och stylingen gick relativt bra, problem som jag stött löstes sig snabbare än de i kodningen och googlandet gav faktiskt bra svar. Gillar fortfarande inte Javascript
